@@ -1,0 +1,9 @@
+TechNova Solutions is a Chennai-based software product company founded in 2018.
+Our core product is NovaFlow - a cloud-based workflow automation platform for small and medium enterprises.
+
+We primarily use Python, FastAPI, PostgreSQL, React, and Next.js for our applications.
+Our backend services are deployed on AWS using ECS and RDS.
+All customer data is encrypted at rest using AES-256 and in transit using TLS 1.3.
+
+Our company follows a remote-first work policy with optional co-working space in T. Nagar, Chennai.
+Weekly all-hands meetings are held every Monday at 10:30 AM IST.

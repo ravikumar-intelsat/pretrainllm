@@ -1,0 +1,14 @@
+Term: FlowForge
+Definition: The visual drag-and-drop builder inside NovaFlow used to create workflows without coding.
+
+Term: NovaNode
+Definition: A single step or action inside a workflow (email, approval, API call, wait, etc.).
+
+Term: TrustScore
+Definition: Internal metric (0-100) that represents how reliably a customer completes workflows on time.
+
+Term: Circuit Breaker Pattern
+Definition: Safety mechanism we use in all external API integrations to prevent cascading failures.
+
+Term: Chennai Core Team
+Definition: The 12-person engineering team located in our T. Nagar office responsible for backend and DevOps.

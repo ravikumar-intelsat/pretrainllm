@@ -1,0 +1,18 @@
+NovaFlow backend:
+- Language: Python 3.11
+- Framework: FastAPI
+- Database: PostgreSQL 16 with TimescaleDB extension for time-series data
+- Message queue: RabbitMQ
+- Cache: Redis 7
+- Search: PostgreSQL full-text + pgvector for embeddings
+
+Frontend:
+- Framework: Next.js 14 (App Router)
+- UI library: shadcn/ui + Tailwind CSS
+- State management: Zustand
+
+DevOps:
+- CI/CD: GitHub Actions
+- Infrastructure: Terraform + AWS
+- Monitoring: Prometheus + Grafana + Sentry
+- Logging: Structured JSON logs to CloudWatch

@@ -1,0 +1,4 @@
+Our company uses zero-trust architecture.
+Every internal service requires mutual TLS 1.3.
+The payments platform is written in Go with PostgreSQL.
+All code is reviewed by at least two senior engineers before merging.

@@ -1,0 +1,9 @@
+TechNova follows a strict zero-trust security architecture.
+Every internal API call requires mutual TLS authentication with client certificates.
+All developers must use hardware security keys (YubiKey or equivalent) for GitHub and AWS access.
+
+We conduct quarterly penetration testing by third-party firms.
+Password policy: minimum 16 characters, no reuse across services, rotated every 90 days.
+All laptops are managed via MDM with full-disk encryption and remote wipe capability.
+
+We do NOT allow personal devices to access production systems (BYOD prohibited for prod).

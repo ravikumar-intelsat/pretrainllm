@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.cache
+
+# Virtual environment
+venv/
+pretrain/venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data and output
+/data/
+/output/
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# Editor directories and files
+.vscode/
